@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Ignore whole folders
+Distribution_Factor/
+data/
+
+# VS Code
+.vscode/

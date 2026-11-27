@@ -15,7 +15,7 @@ def main():
     country = 'Finland'
     league = 'Veikkausliiga'
 
-    json_path = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}.txt"
+    json_path = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}.txt"
 
     links_fs = {
         'England':{

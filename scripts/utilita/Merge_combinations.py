@@ -99,7 +99,7 @@ def write_output(merged_lines, unmerged_lines, input_filename):
 # === File location ===
 current_year = datetime.datetime.now().year
 week_number = datetime.datetime.now().isocalendar()[1]
-output_dir = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+output_dir = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
 input_file = os.path.join(output_dir, "All_combinations.txt")
 
 

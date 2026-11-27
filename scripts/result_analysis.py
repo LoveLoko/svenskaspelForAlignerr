@@ -16,10 +16,10 @@ def main():
 
     if current_week:
         week_number = datetime.datetime.now().isocalendar()[1]
-        output_dir = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+        output_dir = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
     else:
         week_number = datetime.datetime.now().isocalendar()[1] - 1
-        output_dir = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+        output_dir = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
 
     file_path = os.path.join(output_dir, "All_combinations_postTreated.txt")
 

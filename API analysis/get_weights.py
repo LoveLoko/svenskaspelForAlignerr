@@ -216,7 +216,7 @@ DRAW_THRESHOLD = config["DRAW_THRESHOLD"]
 WIN_EPS = config["WIN_EPS"]
 MARGIN_RANGE = config["MARGIN_RANGE"]
 
-json_path = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_updated.txt"
+json_path = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_updated.txt"
 
 with open(json_path, "r") as f:
     data = json.load(f)
@@ -486,7 +486,7 @@ for team in output_data["teams"]:
             k: round(v, 4) for k, v in params[name].items()
         }
 
-output_path = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_final.txt"
+output_path = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_final.txt"
 
 with open(output_path, "w") as f:
     json.dump(output_data, f, indent=4)

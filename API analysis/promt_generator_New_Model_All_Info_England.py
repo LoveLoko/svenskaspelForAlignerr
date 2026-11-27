@@ -52,7 +52,7 @@ links_fs = {
 }
 country = 'Finland'
 league = 'Veikkausliiga'
-LEAGUE_FILE = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\Snap_{league}.json"
+LEAGUE_FILE = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\Snap_{league}.json"
 
 API_KEY = Path(r"C:\myRepo\keys\open_api_key.txt").read_text().strip()
 
@@ -193,7 +193,7 @@ print (prompt)
 
 
 
-#with open(r"C:\Users\artem\Desktop\SvenskaSpel\API analysis\test\test_output.txt", "w") as file:
+#with open(r"C:\Users\artem\Desktop\svenskaspelForAlignerr\API analysis\test\test_output.txt", "w") as file:
 #    file.write(prompt)
 #Call OpenAI API
 response = client.chat.completions.create(
@@ -213,7 +213,7 @@ response = client.chat.completions.create(
 response_text = response.choices[0].message.content
 
 # Create dynamic path
-output_dir = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}"
+output_dir = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}"
 os.makedirs(output_dir, exist_ok=True)
 
 # Set file path and write response

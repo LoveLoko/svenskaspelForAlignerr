@@ -24,7 +24,7 @@ def process_json_file(input_json_file):
     numeric_filename = ''.join(filter(str.isdigit, base_filename))  # Keep only numeric characters
     
     # Construct dynamic output folder and output file name
-    output_folder = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+    output_folder = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
     output_file = os.path.join(output_folder, f"{numeric_filename}.txt")
     
     # Ensure the output directory exists

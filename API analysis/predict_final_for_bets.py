@@ -102,7 +102,7 @@ def main():
         matches = get_matches()
         print (matches)
         # get odds
-        odds_file = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}\{draw_number}.txt"
+        odds_file = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}\{draw_number}.txt"
     else: 
         matches = [{'home': 'IFK Göteb', 'away': 'Brommapoj', 'date': '2026-07-17T19:00:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Mjällby', 'away': 'Västerås', 'date': '2026-07-17T19:00:00+02:00', 'league': 'Allsvenskan'}, {'home': 'AIK', 'away': 'GAIS', 'date': '2026-07-18T15:00:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Hammarby', 'away': 'Degerfors', 'date': '2026-07-19T16:30:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Halmstad', 'away': 'Häcken', 'date': '2026-07-19T16:30:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Elfsborg', 'away': 'Sirius', 'date': '2026-07-19T16:30:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Kalmar', 'away': 'Malmö', 'date': '2026-07-20T19:00:00+02:00', 'league': 'Allsvenskan'}, {'home': 'Örgryte', 'away': 'Djurgårde', 'date': '2026-07-20T19:00:00+02:00', 'league': 'Allsvenskan'}]
         odds_file = fr"C:\myRepo\topptipset\data\2026-07-17\4216.txt"
@@ -136,7 +136,7 @@ def main():
             print(f"Skipping unsupported league: {league}")
             continue
 
-        json_file = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_final.txt"
+        json_file = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\ChatGPT_prediction_for_{league}_final.txt"
 
         with open(json_file, "r", encoding="utf-8") as f:
             data = json.load(f)

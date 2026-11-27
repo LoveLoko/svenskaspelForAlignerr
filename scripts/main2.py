@@ -8,7 +8,6 @@ import datetime
 import logging
 from utilita.Generate_json import generate_draw_json
 from utilita.Get_fetching_number import calculate_week_number
-from utilita.Manual_recombination import process_and_save_combos
 
 def ask_first_generation():
     while True:
@@ -40,7 +39,7 @@ def process_json_file(input_json_file):
     base_filename = os.path.basename(input_json_file)
     numeric_filename = ''.join(filter(str.isdigit, base_filename))
     
-    output_folder = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+    output_folder = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
     output_file = os.path.join(output_folder, f"{numeric_filename}.txt")
     os.makedirs(output_folder, exist_ok=True)
     
@@ -170,7 +169,7 @@ def generate_combinations(prob_table, excluded, factor, threshold, First_Generat
     # Prepare file path
     current_year = datetime.datetime.now().year
     week_number = datetime.datetime.now().isocalendar()[1]
-    output_dir = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+    output_dir = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
     os.makedirs(output_dir, exist_ok=True)
     output_file = os.path.join(output_dir, "All_combinations.txt")
     # Check if weight <= 7 and len(valid_combinations) >= 10
@@ -205,7 +204,7 @@ isManual = False
 ################# manual bets ##################
 if isManual:
     # paste your bets
-    path_manual = r"C:\myRepo\SvenskaSpel\data\2026\Week26\4959_manual.txt"
+    path_manual = r"C:\myRepo\svenskaspelForAlignerr\data\2026\Week26\4959_manual.txt"
     prob_table = []
     with open(path_manual, "r") as f:
         for line in f:
@@ -221,7 +220,7 @@ if prob_table:
     # use print output to not type again comment interactive table
     excluded =  {(6, 2), (4, 0), (12, 0), (9, 2), (3, 0), (11, 2), (10, 0), (7, 2), (2, 2), (8, 2), (5, 2), (0,2), (1,1), (1,2) }
 
-    factors_file = r"C:\myRepo\SvenskaSpel\Distribution_Factor\2026\Week7\Distribution_Factor_merged.txt"
+    factors_file = r"C:\myRepo\svenskaspelForAlignerr\Distribution_Factor\2026\Week7\Distribution_Factor_merged.txt"
 
     with open(factors_file, "r") as f:
         for line in f:
@@ -262,9 +261,5 @@ if prob_table:
             except ValueError:
                 print(f"Skipping malformed line: {line.strip()}")
    
-    #valid_combos = generate_combinations(prob_table, excluded, factor=0.004500, threshold=0.025, First_Generation=True)
-    #print (valid_combos)
-    #print (prob_table)
     print ("number_of_combinations",len_valid_combos)
-    #process_and_save_combos(valid_combos) // works nice save combination and .txt with max 32 combinations
 

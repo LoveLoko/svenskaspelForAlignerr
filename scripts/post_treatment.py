@@ -75,7 +75,7 @@ def analyze_positions(file_path):
 current_year = datetime.datetime.now().year
 week_number = datetime.datetime.now().isocalendar()[1]
 
-output_dir = fr"C:\myRepo\SvenskaSpel\data\{current_year}\Week{week_number}"
+output_dir = fr"C:\myRepo\svenskaspelForAlignerr\data\{current_year}\Week{week_number}"
 os.makedirs(output_dir, exist_ok=True)
 
 input_file = os.path.join(output_dir, "All_combinations.txt")

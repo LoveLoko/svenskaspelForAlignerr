@@ -35,7 +35,7 @@ def main():
             'Premier Division' : 'https://footystats.org/republic-of-ireland/premier-division'},
     }
     print (links_fs[country][league])
-    output_path = fr"C:\myRepo\SvenskaSpel\League_Info\{current_year}\Week{week_number}\Snap_{league}.json"
+    output_path = fr"C:\myRepo\svenskaspelForAlignerr\League_Info\{current_year}\Week{week_number}\Snap_{league}.json"
 
     teams = scrape_england_fs(links_fs[country][league])
 

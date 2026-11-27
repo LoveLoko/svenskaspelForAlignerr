@@ -45,8 +45,8 @@ def plot_data(data):
 def main():
     current_year = datetime.datetime.now().year
     week_number = datetime.datetime.now().isocalendar()[1]
-    input_file = fr"C:\myRepo\SvenskaSpel\Distribution_Factor\{current_year}\Week{week_number}\Distribution_Factor.txt"
-    output_file = fr"C:\myRepo\SvenskaSpel\Distribution_Factor\{current_year}\Week{week_number}\Distribution_Factor_merged.txt"
+    input_file = fr"C:\myRepo\svenskaspelForAlignerr\Distribution_Factor\{current_year}\Week{week_number}\Distribution_Factor.txt"
+    output_file = fr"C:\myRepo\svenskaspelForAlignerr\Distribution_Factor\{current_year}\Week{week_number}\Distribution_Factor_merged.txt"
     
     data = load_data(input_file)
     merged_data = merge_close_values(data)

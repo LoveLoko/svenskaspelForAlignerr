@@ -16,7 +16,7 @@ def noOfDraws_check():
     draw_number = calculate_week_number(current_date)  # e.g., "Week7"
 
     # Construct output folder and output file draw_number
-    output_folder = fr"C:\myRepo\SvenskaSpel\Distribution_Factor\{current_year}\Week{week_number}"
+    output_folder = fr"C:\myRepo\svenskaspelForAlignerr\Distribution_Factor\{current_year}\Week{week_number}"
     os.makedirs(output_folder, exist_ok=True)
 
     # Construct output file path

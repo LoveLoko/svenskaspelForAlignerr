@@ -11,7 +11,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(
 BASE_URL = "https://api.spela.svenskaspel.se"
 
 # Save Path
-SAVE_PATH = r'C:\myRepo\SvenskaSpel\scripts\tests\json'
+SAVE_PATH = r'C:\myRepo\svenskaspelForAlignerr\scripts\json'
 os.makedirs(SAVE_PATH, exist_ok=True)
 
 def generate_api_url(draw_number):
